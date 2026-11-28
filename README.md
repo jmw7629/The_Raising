@@ -50,6 +50,11 @@ Each combines known techniques. None has been audited against the literature.
 Human oversight is fixed throughout: pausing, correcting and retraining always work
 and never wait, and the model can disagree only by voice, on the record.
 
+## The film
+
+A three-minute film about this project: [film/The-Raising.mp4](film/The-Raising.mp4). Its script is in [film/SCRIPT.md](film/SCRIPT.md).
+Images, video, narration and music were generated with Higgsfield; every family shown is fictional, and the narrator is a stock AI voice.
+
 ## One generation
 
 ![The cycle of one generation, with pause and correction always available](images/cycle.png)
